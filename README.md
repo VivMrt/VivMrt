@@ -94,3 +94,7 @@
 <!-- Divider -->
 <p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
 
+<!-- Views counter -->
+<h1 align="center">
+  <img src="https://komarev.com/ghpvc/?username=VivMrt&color=blueviolet&style=plastic&label=profile+views" alt="Profile views" />
+</h1>
