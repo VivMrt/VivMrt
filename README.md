@@ -1,57 +1,90 @@
-<h1>Hewwo</h1>
-<p align="center">
-<img width="200px" src="https://64.media.tumblr.com/17566920d124c7efb7b726aaa4bbe862/2990b3e1e56e952d-86/s500x750/b06bb335ce72a338db66098252c2dd36d2db5f0a.pnj" style="transform: scaleX(-1); alt="qr"/>
+<br>
+<!-- Divider -->
+<p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
+<!-- Header -->
+<table align="center" border="0">
+<!-- Row 1 -->
+  <tr>
+ <!-- Left img -->
+    <td rowspan="3" align="center" valign="middle"> 
+      <br> <img width="auto" height="130" alt="Kayn scythe" src="https://github.com/user-attachments/assets/27e69096-ae6a-4a34-aa66-7c3732f993eb" />
+    </td>
+    <td colspan="2" align="center" valign="middle">
+      <h2>𝘏𝘪, 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘙𝘪𝘯</h2>
+      <p> 𝘌𝘚𝘛𝘗 8𝘸7 (𝘴𝘰/𝘴𝘱 873) 𝘚𝘓𝘜𝘌𝘕 | 𝘝𝘍𝘌𝘓 | 𝘚𝘓𝘌 | 24 𝘺.𝘰 </p>
+    </td>
+ <!-- Right img -->
+    <td rowspan="3" align="center" valign="middle">
+      <br> <img width="auto" height="130" alt="Rhaast scythe" src="https://github.com/user-attachments/assets/4aaab08e-528c-4d02-95ad-ee7a1250599a" />
+    </td>
+  </tr>
+<!-- Row 2 -->
+  <tr>
+    <td align="center" valign="middle">𝘈𝘯𝘺 𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴</td>
+    <td align="center" valign="middle">
+      <img width="40" height="40" alt="flag" src= "https://github.com/user-attachments/assets/89f7dfb9-2ad0-4639-bd72-72c4ceadd68e" />
+    </td>
+  </tr>
+</table>
 
-  <p align="center"> Names Rin</p>
-  <p align="center"> Any pronouns (I'm non-binary)</p>
-  <p align="center"> ESTP 8w7 (so/sp 873) SLUEN VFEL SLE | 24 y.o.</p>
-
+<!-- Links -->
 <p align="center">
 <a href="https://en.pronouns.page/@Rin_Ermine">
 <img src="https://img.shields.io/badge/Pronouns_Page-blue?style=for-the-badge" alt="PronouncePage Badge"/> </a>
   <a href="https://rnrmnecard.carrd.co/">
     <img src="https://img.shields.io/badge/Card_Profile-red?style=for-the-badge" alt="Card Badge"/> </a>
 </p>
+<br>
+<!-- Discord-->
+<p align="center">
+    &nbsp;&nbsp;&nbsp;
+  <a href="https://discordapp.com/users/vv_mrt/">
+    <img width="auto" height="60" alt="discord" src="https://github.com/user-attachments/assets/9b2f1cc0-2421-4e66-8f93-725dcab398de" />
+  </a>
+  <!--TG -->
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/Rn_Rmne">
+   <img width="auto" height="60" alt="telegram" src="https://github.com/user-attachments/assets/e2d8e5cc-2f38-40db-9d16-2eaa55eae00a" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <!-- Steam-->
+  <a href="https://steamcommunity.com/id/RnRmine/">
+    <img width="auto" height="60" alt="steam" src="https://github.com/user-attachments/assets/8733753a-7323-4879-b5a7-f9ea6de5befc" />
+  </a>
+</p>
+<!-- Divider -->
+<p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
 
+<!-- Banner Caution -->
 > [!CAUTION]
-> i have no dni lists, because like to chat with anyone. <ins>Your tastes, views, worldview, pairings etc. on are your business, not mine.</ins>
+> 𝘪 𝘥𝘰𝘯’𝘵 𝘬𝘦𝘦𝘱 𝘢 𝘥𝘯𝘪 𝘭𝘪𝘴𝘵 — 𝘪 𝘫𝘶𝘴𝘵 𝘭𝘪𝘬𝘦 𝘵𝘢𝘭𝘬𝘪𝘯' 𝘵𝘰 𝘢𝘯𝘺𝘰𝘯𝘦. <ins> 𝘺𝘰𝘶𝘳 𝘵𝘢𝘴𝘵𝘦𝘴, 𝘷𝘪𝘦𝘸𝘴, 𝘴𝘩𝘪𝘱𝘴, 𝘦𝘵𝘤. 𝘢𝘳𝘦 𝘺𝘰𝘶𝘳 𝘣𝘶𝘴𝘪𝘯𝘦𝘴𝘴, 𝘯𝘰𝘵 𝘮𝘪𝘯𝘦.</ins><br>
+> ... 𝘪 𝘢𝘭𝘴𝘰 𝘴𝘱𝘦𝘢𝘬 𝘮𝘺 𝘮𝘪𝘯𝘥 𝘢 𝘭𝘰𝘵 — 𝘦𝘴𝘱𝘦𝘤𝘪𝘢𝘭𝘭𝘺 𝘸𝘩𝘦𝘯 𝘪𝘵’𝘴 𝘴𝘰𝘮𝘦𝘵𝘩𝘪𝘯𝘨 𝘯𝘦𝘨𝘢𝘵𝘪𝘷𝘦.
+<!-- Divider -->
+<p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
 
-<h1>Short info</h1>
-<p>U may see me cosplaying in Pony Town: Warframe, League of Legends, Sonic the Hedgehog, Pacific Rim, ARK:Survival Evolved, Transformers, Portal, Evangelion, Tolkien, DMC, DOOM, Crash Bandicoot, AFK Arena, Overwatch, Roblox, HOYO games, DC, Marvel, The Boys, Boneworks, FNaF, Murder Drones, Hellaverse, CRK, He-Man (MOTU), Subnautica</p>
-<p align="center"> <img width="150px" src="https://64.media.tumblr.com/d548ff7223812f0522aa8dea8007cc8a/8322952c6acb2a6b-1c/s1280x1920/4e88d7289072b34555773453c4d367e176d0f44f.pnj" alt="qr"/> </p>
-
-
-<h1>League of Legends</h1>
-<p align="center"> ᴏᴛᴘ - ɪꜱ ɴᴏᴛ ᴀ ᴅɪꜱᴇᴀꜱᴇ, ɪꜱ ᴀ ʙʟᴇꜱꜱɪɴɢ</p>
-<p align="center"> <img width="250" height="450" src="https://github.com/user-attachments/assets/4e7dd4a2-371d-45bc-9f56-677e2877feee" /></p>
-
-<p align="center"> i'm OTP Kayn. Main acc EUW (also playing soloq on RU). Karasmai's child.
-<p align="center"><n>Favourite skin: Odyssey Kayn</n></p>
-
-<p align="center">My games and profile overview btw</p>
-<p align="center">
-  <img width="430" height="300" src="https://github.com/user-attachments/assets/9683500d-9139-44a8-810e-9b647f1502c8" />
- <img width="340" src="https://github.com/user-attachments/assets/626bc892-7e8e-45b5-8146-bf7145f87738" >
-  
-
-
-<h1>My core</h1>
-<p align="center">
-<img width="300px" src="https://c.tenor.com/TACNGGVLbkkAAAAd/tenor.gif" alt="qr"/>
-<img width="340px" src="https://c.tenor.com/PL8-xmsuqLcAAAAd/tenor.gif" alt="qr"/>
-<img width="290px" src="https://comicvine.gamespot.com/a/uploads/original/11119/111192150/5897111-0678253122-latest" alt="qr"/>
+<!-- Info table-->
+<p align = "left">
+<img width="204" height="228" alt="Kayn Odyssey" src="https://github.com/user-attachments/assets/3c7c6599-892c-4cee-ac49-088b0b333aec" />
 </p>
-
-<p align= "center">
-  
-<img width="300px" src= "https://media1.tenor.com/m/PPOcwQ4gZk4AAAAC/attack-dont-mess-with-me.gif" alt="dr2"/>
-
-<img width="200px" src= "https://media1.tenor.com/m/8-IUUz6m-G4AAAAC/lizard.gif" alt="dr2"/>
-</p>
-
-
-<p align="center">
-<img height ="10px" width="800px" src="https://64.media.tumblr.com/1e7eecd65aea1e2e23c4097118c1a75a/8b534700d0de740d-28/s540x810/44e6d9116b60f3900b732620957139fae496aba6.gifv" alt="qr"/>
-</p>
- 
+<table align="right" border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <td rowspan="6" align="center" valign="middle">
+      <!-- Big left cell -->
+      <img width="auto" height="200" alt="Pony Town Icon" src="https://github.com/user-attachments/assets/7ce42e28-d76f-4f09-824d-4213f3d163f5" />
+    </td>
+    <td align="center">𝘞𝘢𝘳𝘧𝘳𝘢𝘮𝘦, 𝘓𝘦𝘢𝘨𝘶𝘦 𝘰𝘧 𝘓𝘦𝘨𝘦𝘯𝘥𝘴, 𝘚𝘰𝘯𝘪𝘤 𝘵𝘩𝘦 𝘏𝘦𝘥𝘨𝘦𝘩𝘰𝘨,</td>
+  </tr>
+  <tr><td align="center">𝘈𝘙𝘒:𝘚𝘶𝘳𝘷𝘪𝘷𝘢𝘭 𝘌𝘷𝘰𝘭𝘷𝘦𝘥, 𝘛𝘳𝘢𝘯𝘴𝘧𝘰𝘳𝘮𝘦𝘳𝘴, 𝘗𝘰𝘳𝘵𝘢𝘭,</td></tr>
+  <tr><td align="center">𝘌𝘷𝘢𝘯𝘨𝘦𝘭𝘪𝘰𝘯, 𝘛𝘰𝘭𝘬𝘪𝘦𝘯, 𝘋𝘔𝘊, 𝘋𝘖𝘖𝘔, 𝘏𝘦-𝘔𝘢𝘯 (𝘔𝘖𝘛𝘜),</td></tr>
+  <tr><td align="center">𝘊𝘳𝘢𝘴𝘩 𝘉𝘢𝘯𝘥𝘪𝘤𝘰𝘰𝘵, 𝘈𝘍𝘒 𝘈𝘳𝘦𝘯𝘢, 𝘖𝘷𝘦𝘳𝘸𝘢𝘵𝘤𝘩,</td></tr>
+  <tr><td align="center">𝘙𝘰𝘣𝘭𝘰𝘹, 𝘏𝘖𝘠𝘖 𝘨𝘢𝘮𝘦𝘴, 𝘋𝘊, 𝘗𝘢𝘤𝘪𝘧𝘪𝘤 𝘙𝘪𝘮,</td></tr>
+  <tr><td align="center"> 𝘔𝘢𝘳𝘷𝘦𝘭, 𝘛𝘩𝘦 𝘉𝘰𝘺𝘴, 𝘊𝘙𝘒, 𝘚𝘶𝘣𝘯𝘢𝘶𝘵𝘪𝘤𝘢</td></tr>
+  <tr>
+    <!-- Small left cell -->
+    <td align="center" valign="middle"><p>𝘜 𝘮𝘢𝘺 𝘴𝘦𝘦 𝘮𝘦 𝘤𝘰𝘴𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘪𝘯 𝘗𝘰𝘯𝘺 𝘛𝘰𝘸𝘯</p></td>
+    <td align="center">𝘉𝘰𝘯𝘦𝘸𝘰𝘳𝘬𝘴, 𝘍𝘕𝘢𝘍, 𝘔𝘶𝘳𝘥𝘦𝘳 𝘋𝘳𝘰𝘯𝘦𝘴, 𝘏𝘦𝘭𝘭𝘢𝘷𝘦𝘳𝘴𝘦,</td>
+  </tr>
+</table>
+<!-- Divider -->
+<p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
 
