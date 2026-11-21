@@ -62,27 +62,33 @@
 <!-- Divider -->
 <p><img width="1080" height="3" alt="divider" src="https://github.com/user-attachments/assets/831cff8e-a3a2-42e8-a53c-f5d13874a7bb" /></p>
 
-<!-- Info table-->
-<p align = "left">
-<img width="204" height="228" alt="Kayn Odyssey" src="https://github.com/user-attachments/assets/3c7c6599-892c-4cee-ac49-088b0b333aec" />
-</p>
-<table align="right" border="1" cellpadding="8" cellspacing="0">
+<!-- Info table -->
+<table align="center" border="0" cellpadding="8" cellspacing="0">
   <tr>
-    <td rowspan="6" align="center" valign="middle">
-      <!-- Big left cell -->
-      <img width="auto" height="200" alt="Pony Town Icon" src="https://github.com/user-attachments/assets/7ce42e28-d76f-4f09-824d-4213f3d163f5" />
+    <!-- Left -->
+    <td align="center" width="204">
+      <img width="auto" height="228" alt="Kayn Odyssey" src="https://github.com/user-attachments/assets/3c7c6599-892c-4cee-ac49-088b0b333aec" />
     </td>
-    <td align="center">𝘞𝘢𝘳𝘧𝘳𝘢𝘮𝘦, 𝘓𝘦𝘢𝘨𝘶𝘦 𝘰𝘧 𝘓𝘦𝘨𝘦𝘯𝘥𝘴, 𝘚𝘰𝘯𝘪𝘤 𝘵𝘩𝘦 𝘏𝘦𝘥𝘨𝘦𝘩𝘰𝘨,</td>
-  </tr>
-  <tr><td align="center">𝘈𝘙𝘒:𝘚𝘶𝘳𝘷𝘪𝘷𝘢𝘭 𝘌𝘷𝘰𝘭𝘷𝘦𝘥, 𝘛𝘳𝘢𝘯𝘴𝘧𝘰𝘳𝘮𝘦𝘳𝘴, 𝘗𝘰𝘳𝘵𝘢𝘭,</td></tr>
-  <tr><td align="center">𝘌𝘷𝘢𝘯𝘨𝘦𝘭𝘪𝘰𝘯, 𝘛𝘰𝘭𝘬𝘪𝘦𝘯, 𝘋𝘔𝘊, 𝘋𝘖𝘖𝘔, 𝘏𝘦-𝘔𝘢𝘯 (𝘔𝘖𝘛𝘜),</td></tr>
-  <tr><td align="center">𝘊𝘳𝘢𝘴𝘩 𝘉𝘢𝘯𝘥𝘪𝘤𝘰𝘰𝘵, 𝘈𝘍𝘒 𝘈𝘳𝘦𝘯𝘢, 𝘖𝘷𝘦𝘳𝘸𝘢𝘵𝘤𝘩,</td></tr>
-  <tr><td align="center">𝘙𝘰𝘣𝘭𝘰𝘹, 𝘏𝘖𝘠𝘖 𝘨𝘢𝘮𝘦𝘴, 𝘋𝘊, 𝘗𝘢𝘤𝘪𝘧𝘪𝘤 𝘙𝘪𝘮,</td></tr>
-  <tr><td align="center"> 𝘔𝘢𝘳𝘷𝘦𝘭, 𝘛𝘩𝘦 𝘉𝘰𝘺𝘴, 𝘊𝘙𝘒, 𝘚𝘶𝘣𝘯𝘢𝘶𝘵𝘪𝘤𝘢</td></tr>
-  <tr>
-    <!-- Small left cell -->
-    <td align="center" valign="middle"><p>𝘜 𝘮𝘢𝘺 𝘴𝘦𝘦 𝘮𝘦 𝘤𝘰𝘴𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘪𝘯 𝘗𝘰𝘯𝘺 𝘛𝘰𝘸𝘯</p></td>
-    <td align="center">𝘉𝘰𝘯𝘦𝘸𝘰𝘳𝘬𝘴, 𝘍𝘕𝘢𝘍, 𝘔𝘶𝘳𝘥𝘦𝘳 𝘋𝘳𝘰𝘯𝘦𝘴, 𝘏𝘦𝘭𝘭𝘢𝘷𝘦𝘳𝘴𝘦,</td>
+    <!-- Right -->
+    <td valign="top">
+      <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+          <td rowspan="6" align="center" valign="middle">
+            <img width="auto" height="200" alt="Pony Town Icon" src="https://github.com/user-attachments/assets/7ce42e28-d76f-4f09-824d-4213f3d163f5" />
+          </td>
+          <td align="center">𝘞𝘢𝘳𝘧𝘳𝘢𝘮𝘦, 𝘓𝘦𝘢𝘨𝘶𝘦 𝘰𝘧 𝘓𝘦𝘨𝘦𝘯𝘥𝘴, 𝘚𝘰𝘯𝘪𝘤 𝘵𝘩𝘦 𝘏𝘦𝘥𝘨𝘦𝘩𝘰𝘨,</td>
+        </tr>
+        <tr><td align="center">𝘈𝘙𝘒:𝘚𝘶𝘳𝘷𝘪𝘷𝘢𝘭 𝘌𝘷𝘰𝘭𝘷𝘦𝘥, 𝘛𝘳𝘢𝘯𝘴𝘧𝘰𝘳𝘮𝘦𝘳𝘴, 𝘗𝘰𝘳𝘵𝘢𝘭,</td></tr>
+        <tr><td align="center">𝘌𝘷𝘢𝘯𝘨𝘦𝘭𝘪𝘰𝘯, 𝘛𝘰𝘭𝘬𝘪𝘦𝘯, 𝘋𝘔𝘊, 𝘋𝘖𝘖𝘔, 𝘏𝘦-𝘔𝘢𝘯 (𝘔𝘖𝘛𝘜),</td></tr>
+        <tr><td align="center">𝘊𝘳𝘢𝘴𝘩 𝘉𝘢𝘯𝘥𝘪𝘤𝘰𝘰𝘵, 𝘈𝘍𝘒 𝘈𝘳𝘦𝘯𝘢, 𝘖𝘷𝘦𝘳𝘸𝘢𝘵𝘤𝘩,</td></tr>
+        <tr><td align="center">𝘙𝘰𝘣𝘭𝘰𝘹, 𝘏𝘖𝘠𝘖 𝘨𝘢𝘮𝘦𝘴, 𝘋𝘊, 𝘗𝘢𝘤𝘪𝘧𝘪𝘤 𝘙𝘪𝘮,</td></tr>
+        <tr><td align="center">𝘔𝘢𝘳𝘷𝘦𝘭, 𝘛𝘩𝘦 𝘉𝘰𝘺𝘴, 𝘊𝘙𝘒, 𝘚𝘶𝘣𝘯𝘢𝘶𝘵𝘪𝘤𝘢</td></tr>
+        <tr>
+          <td align="center" valign="middle"><p>𝘜 𝘮𝘢𝘺 𝘴𝘦𝘦 𝘮𝘦 𝘤𝘰𝘴𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘪𝘯 𝘗𝘰𝘯𝘺 𝘛𝘰𝘸𝘯</p></td>
+          <td align="center">𝘉𝘰𝘯𝘦𝘸𝘰𝘳𝘬𝘴, 𝘍𝘕𝘢𝘍, 𝘔𝘶𝘳𝘥𝘦𝘳 𝘋𝘳𝘰𝘯𝘦𝘴, 𝘏𝘦𝘭𝘭𝘢𝘷𝘦𝘳𝘴𝘦,</td>
+        </tr>
+      </table>
+    </td>
   </tr>
 </table>
 <!-- Divider -->
