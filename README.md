@@ -34,22 +34,6 @@
   <a href="https://rnrmnecard.carrd.co/">
     <img src="https://img.shields.io/badge/Card_Profile-red?style=for-the-badge" alt="Card Badge"/> </a>
 </p>
-<br>
-<!-- Discord-->
-<p align="center">
-    &nbsp;&nbsp;&nbsp;
-  <a href="https://discordapp.com/users/vv_mrt/">
-    <img width="auto" height="60" alt="discord" src="https://github.com/user-attachments/assets/9b2f1cc0-2421-4e66-8f93-725dcab398de" />
-  </a>
-  <!--TG -->
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/Rn_Rmne">
-   <img width="auto" height="60" alt="telegram" src="https://github.com/user-attachments/assets/e2d8e5cc-2f38-40db-9d16-2eaa55eae00a" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <!-- Steam-->
-  <a href="https://steamcommunity.com/id/RnRmine/">
-    <img width="auto" height="60" alt="steam" src="https://github.com/user-attachments/assets/8733753a-7323-4879-b5a7-f9ea6de5befc" />
   </a>
 </p>
 <!-- Divider -->
